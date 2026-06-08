@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🇮🇩 Ringkasan UAS Pancasila Kelas 7</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red: #CC0000; --gold: #E8A000; --navy: #0d1b2e;
+  --green: #1a6e35; --blue: #1a4d8f; --white: #fff;
+  --light: #f5f7fa; --text: #1a1a2e;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Outfit', sans-serif; background: var(--navy); color: var(--text); }
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #8B0000, var(--red));
+  color: white; text-align: center; padding: 2.5rem 1.5rem 2rem;
+  position: relative; overflow: hidden;
+}
+.header::after {
+  content: ''; position: absolute; inset: 0;
+  background: repeating-linear-gradient(45deg, transparent, transparent 15px, rgba(255,255,255,.03) 15px, rgba(255,255,255,.03) 30px);
+}
+.header-inner { position: relative; z-index: 1; }
+.header h1 { font-size: clamp(1.6rem,5vw,2.8rem); font-weight: 900; line-height: 1.1; }
+.header p { margin-top: .5rem; opacity: .85; font-size: .95rem; }
+.badges { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; }
+.badge { background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.3); color: white; padding: .3rem .9rem; border-radius: 99px; font-size: .8rem; font-weight: 600; }
+.badge.gold { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+
+/* NAV */
+.nav { position: sticky; top: 0; z-index: 100; background: #0a1520; padding: .7rem 1rem; display: flex; gap: .4rem; flex-wrap: wrap; justify-content: center; border-bottom: 2px solid var(--red); }
+.nav-btn { padding: .45rem 1rem; border: 2px solid rgba(255,255,255,.15); border-radius: 8px; background: transparent; color: rgba(255,255,255,.65); font-family: 'Outfit', sans-serif; font-size: .82rem; font-weight: 600; cursor: pointer; transition: all .2s; white-space: nowrap; }
+.nav-btn:hover, .nav-btn.active { background: var(--red); border-color: var(--red); color: white; box-shadow: 0 4px 12px rgba(204,0,0,.4); }
+
+/* MAIN */
+.main { max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+.section { display: none; animation: fadeIn .35s ease; }
+.section.active { display: block; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; } }
+
+/* SECTION TITLE */
+.sec-title { display: flex; align-items: center; gap: .75rem; margin-bottom: 1.25rem; }
+.sec-num { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 1.1rem; color: white; flex-shrink: 0; }
+.sec-num.red { background: var(--red); }
+.sec-num.green { background: var(--green); }
+.sec-num.blue { background: var(--blue); }
+.sec-num.gold { background: var(--gold); color: var(--navy); }
+.sec-title h2 { font-size: 1.35rem; font-weight: 900; color: white; }
+
+/* CARD */
+.card { background: white; border-radius: 14px; padding: 1.25rem 1.4rem; margin-bottom: 1.1rem; box-shadow: 0 4px 20px rgba(0,0,0,.15); border-left: 4px solid var(--red); }
+.card.green { border-left-color: var(--green); }
+.card.blue { border-left-color: var(--blue); }
+.card.gold { border-left-color: var(--gold); }
+.card h3 { font-size: .95rem; font-weight: 700; margin-bottom: .65rem; display: flex; align-items: center; gap: .4rem; }
+.card.red h3 { color: var(--red); }
+.card h3, .card:not([class*=" "]) h3 { color: var(--red); }
+.card.green h3 { color: var(--green); }
+.card.blue h3 { color: var(--blue); }
+.card.gold h3 { color: #8a5c00; }
+.card p, .card li { font-size: .88rem; line-height: 1.65; color: #2a2a2a; }
+.card ul, .card ol { padding-left: 1.2rem; }
+.card li { margin-bottom: .25rem; }
+
+/* TIP BOX */
+.tip { background: #fff8e6; border: 2px solid var(--gold); border-radius: 12px; padding: 1rem 1.2rem; margin-bottom: 1.1rem; }
+.tip h4 { font-size: .88rem; font-weight: 700; color: #7a5000; margin-bottom: .4rem; }
+.tip p, .tip li { font-size: .85rem; color: #4a3200; line-height: 1.6; }
+.tip ul { padding-left: 1.1rem; }
+.hl { background: var(--gold); color: var(--navy); font-weight: 700; padding: .05rem .35rem; border-radius: 4px; }
+
+/* AGAMA TABLE */
+.tbl { width: 100%; border-collapse: collapse; font-size: .82rem; border-radius: 10px; overflow: hidden; margin-top: .5rem; }
+.tbl th { background: var(--red); color: white; padding: .55rem .7rem; text-align: left; font-weight: 700; font-size: .8rem; }
+.card.green .tbl th { background: var(--green); }
+.card.blue .tbl th { background: var(--blue); }
+.tbl td { padding: .5rem .7rem; border-bottom: 1px solid #eee; }
+.tbl tr:last-child td { border-bottom: none; }
+.tbl tr:nth-child(even) td { background: #fafafa; }
+
+/* SILA CARDS */
+.sila-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px,1fr)); gap: .9rem; margin-bottom: 1.1rem; }
+.sila { border-radius: 14px; padding: 1.1rem 1.2rem; color: white; }
+.sila h4 { font-size: .75rem; font-weight: 700; opacity: .8; margin-bottom: .2rem; text-transform: uppercase; letter-spacing: .5px; }
+.sila h3 { font-size: .92rem; font-weight: 700; line-height: 1.3; margin-bottom: .5rem; }
+.sila p { font-size: .8rem; opacity: .9; line-height: 1.5; }
+.s1 { background: linear-gradient(135deg,#1a237e,#283593); }
+.s2 { background: linear-gradient(135deg,#880e4f,#ad1457); }
+.s3 { background: linear-gradient(135deg,#1b5e20,#2e7d32); }
+.s4 { background: linear-gradient(135deg,#e65100,#ef6c00); }
+.s5 { background: linear-gradient(135deg,#4a148c,#6a1b9a); }
+
+/* NORMA GRID */
+.norma-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px,1fr)); gap: .9rem; margin-bottom: 1.1rem; }
+.norma-card { background: white; border-radius: 12px; padding: 1.1rem; box-shadow: 0 3px 14px rgba(0,0,0,.12); text-align: center; }
+.norma-icon { font-size: 2.2rem; margin-bottom: .4rem; }
+.norma-card h4 { font-size: .92rem; font-weight: 700; margin-bottom: .35rem; color: var(--navy); }
+.norma-sumber { font-size: .75rem; color: #777; margin-bottom: .35rem; }
+.norma-sanksi { background: #fff0f0; border-radius: 6px; padding: .3rem .5rem; font-size: .78rem; color: var(--red); font-weight: 700; margin-bottom: .3rem; }
+.norma-sanksi.gold { background: #fff8e0; color: #8a5c00; }
+.norma-sanksi.gray { background: #f0f0f0; color: #555; }
+.norma-contoh { font-size: .78rem; color: #555; margin-top: .25rem; }
+
+/* TIMELINE */
+.tl { position: relative; padding-left: 2rem; }
+.tl::before { content:''; position:absolute; left:.65rem; top:0; bottom:0; width:3px; background:linear-gradient(to bottom, var(--red),var(--gold)); border-radius:3px; }
+.tl-item { position: relative; background: white; border-radius: 12px; padding: .9rem 1.1rem; margin-bottom: .9rem; box-shadow: 0 2px 10px rgba(0,0,0,.1); }
+.tl-item::before { content:''; position:absolute; left:-1.57rem; top:1rem; width:13px; height:13px; border-radius:50%; background:var(--red); border:3px solid white; box-shadow:0 0 0 2px var(--red); }
+.tl-date { font-size: .75rem; font-weight: 700; color: var(--red); text-transform: uppercase; letter-spacing: .5px; margin-bottom: .25rem; }
+.tl-item p { font-size: .86rem; color: #333; line-height: 1.55; }
+
+/* COMPARE TABLE */
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 1.1rem; }
+.compare-col { background: white; border-radius: 12px; padding: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+.compare-col h4 { font-weight: 800; font-size: .9rem; margin-bottom: .6rem; padding: .4rem .7rem; border-radius: 7px; color: white; text-align: center; }
+.compare-col.k h4 { background: var(--green); }
+.compare-col.f h4 { background: var(--blue); }
+.compare-col li { font-size: .82rem; color: #333; margin-bottom: .3rem; line-height: 1.5; }
+.compare-col ul { padding-left: 1rem; }
+
+/* KUIS */
+.score-bar { background: rgba(255,255,255,.08); border-radius: 12px; padding: .9rem 1.3rem; margin-bottom: 1.3rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.score-bar span { color: rgba(255,255,255,.8); font-size: .9rem; font-weight: 600; }
+.score-num { font-size: 2.2rem; font-weight: 900; color: var(--gold); }
+.reset-btn { margin-left: auto; background: var(--red); color: white; border: none; padding: .4rem 1rem; border-radius: 8px; font-family:'Outfit',sans-serif; font-weight: 700; cursor: pointer; font-size: .85rem; }
+.q-box { background: white; border-radius: 14px; padding: 1.25rem; margin-bottom: 1rem; box-shadow: 0 3px 16px rgba(0,0,0,.13); }
+.q-num { font-size: .75rem; font-weight: 700; color: var(--red); margin-bottom: .4rem; }
+.q-box h3 { font-size: .92rem; font-weight: 700; color: var(--navy); margin-bottom: .65rem; line-height: 1.4; }
+.opts { display: flex; flex-wrap: wrap; gap: .45rem; }
+.opt { flex: 1; min-width: 130px; padding: .45rem .9rem; border: 2px solid #ddd; border-radius: 8px; background: #fafafa; font-family:'Outfit',sans-serif; font-size: .83rem; cursor: pointer; text-align: left; transition: all .2s; }
+.opt:hover { border-color: var(--red); background: #fff5f5; }
+.opt.correct { background: #e8f5e9; border-color: #388e3c; color: #1b5e20; font-weight: 700; }
+.opt.wrong { background: #ffebee; border-color: #e53935; color: #b71c1c; text-decoration: line-through; }
+.fb { margin-top: .55rem; font-size: .83rem; font-weight: 600; min-height: 1.1rem; }
+.fb.ok { color: #388e3c; } .fb.no { color: #e53935; }
+
+/* WILAYAH VISUAL */
+.laut-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px,1fr)); gap: .7rem; margin-bottom: 1rem; }
+.laut-card { background: white; border-radius: 11px; padding: .9rem 1rem; box-shadow: 0 2px 10px rgba(0,0,0,.1); border-top: 3px solid var(--blue); text-align: center; }
+.laut-card .laut-km { font-size: 1.4rem; font-weight: 900; color: var(--blue); }
+.laut-card .laut-nama { font-size: .82rem; font-weight: 700; color: var(--navy); margin: .15rem 0; }
+.laut-card .laut-desc { font-size: .75rem; color: #666; }
+
+/* SUKU TABLE */
+.suku-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px,1fr)); gap: .7rem; margin-bottom: 1rem; }
+.suku-card { background: white; border-radius: 11px; padding: .9rem 1rem; box-shadow: 0 2px 10px rgba(0,0,0,.1); border-left: 3px solid var(--green); }
+.suku-card h5 { font-size: .82rem; font-weight: 800; color: var(--green); margin-bottom: .3rem; }
+.suku-card p { font-size: .78rem; color: #444; line-height: 1.5; }
+
+@media(max-width:500px) {
+  .sila-grid,.compare { grid-template-columns:1fr; }
+  .norma-grid { grid-template-columns:repeat(2,1fr); }
+  .laut-grid { grid-template-columns:repeat(2,1fr); }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div style="font-size:2.2rem;margin-bottom:.6rem">🇮🇩📚✨</div>
+    <h1>Ringkasan UAS Pendidikan Pancasila<br>Kelas VII</h1>
+    <p>Berdasarkan Kisi-Kisi ASAT Resmi · 50 Soal</p>
+    <div class="badges">
+      <span class="badge gold">⭐ Sesuai Kisi-Kisi</span>
+      <span class="badge">🌏 Bhinneka Tunggal Ika</span>
+      <span class="badge">🗺️ Wilayah NKRI</span>
+      <span class="badge">🧠 30 Soal Latihan</span>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <button class="nav-btn active" onclick="go('bti')">🌏 Bhinneka</button>
+  <button class="nav-btn" onclick="go('nkri')">🗺️ NKRI</button>
+  <button class="nav-btn" onclick="go('kuis')">🧠 Kuis</button>
+</div>
+
+<div class="main">
+
+<!-- ======== BHINNEKA TUNGGAL IKA ======== -->
+<div class="section active" id="bti">
+  <div class="sec-title"><div class="sec-num green">🌏</div><h2>Bhinneka Tunggal Ika — Soal 1–25</h2></div>
+
+  <div class="tip">
+    <h4>🔑 KUNCI INGAT CEPAT</h4>
+    <p>Bhinneka Tunggal Ika = <strong>"Berbeda-beda tetapi tetap satu jua"</strong><br>
+    Sumber: Kitab <strong>Sutasoma</strong> karya <strong>Empu Tantular</strong> (Majapahit)<br>
+    Tertulis di pita yang digenggam <strong>Garuda Pancasila</strong></p>
+  </div>
+
+  <!-- Makna Keberagaman -->
+  <div class="card green">
+    <h3>🧩 Makna Keberagaman (Soal 1)</h3>
+    <ul>
+      <li>Keberagaman = kondisi/sifat yang beragam (ras, agama, budaya, nilai) — <em>Widiyanto</em></li>
+      <li>Keberagaman adalah <strong>fitrah manusia</strong> yang tidak bisa dihilangkan — <em>Din Syamsuddin</em></li>
+      <li>Bisa berdampak <strong>positif</strong> (kreativitas, kekayaan budaya) dan <strong>negatif</strong> (potensi konflik)</li>
+      <li>Bangsa majemuk = bangsa yang terdiri dari berbagai suku, budaya, agama, ras yang beragam</li>
+    </ul>
+  </div>
+
+  <!-- Faktor penyebab -->
+  <div class="card gold">
+    <h3>⚙️ Faktor Penyebab Keberagaman (Soal 2–3)</h3>
+    <ol>
+      <li><strong>Letak Strategis</strong> — diapit 2 samudra (Pasifik & Hindia) dan 2 benua (Asia & Australia) → jalur perdagangan internasional → masuk pengaruh luar</li>
+      <li><strong>Negara Kepulauan</strong> — 16.766 pulau (BPS 2021); 5 pulau besar: <span class="hl">Kalimantan, Sumatra, Papua, Sulawesi, Jawa</span></li>
+      <li><strong>Perbedaan Kondisi Alam</strong> — pegunungan, pantai, dataran → gaya hidup, makanan, rumah berbeda</li>
+      <li><strong>Transportasi & Komunikasi</strong> — kemajuan sarana mempengaruhi kecepatan perubahan</li>
+      <li><strong>Penerimaan Masyarakat atas Perubahan</strong> — ada yang terbuka, ada yang menutup diri</li>
+    </ol>
+  </div>
+
+  <!-- Cara membangun harmonis -->
+  <div class="card">
+    <h3>🤝 Cara Membangun Masyarakat Harmonis (Soal 4)</h3>
+    <ul>
+      <li>Saling menghormati dan menghargai perbedaan</li>
+      <li>Menjunjung semboyan Bhinneka Tunggal Ika</li>
+      <li>Toleransi antarumat beragama dan antarsuku</li>
+      <li>Tidak memaksakan kehendak kepada orang lain</li>
+      <li>Gotong royong dan kerja sama dalam masyarakat</li>
+    </ul>
+  </div>
+
+  <!-- Suku Bangsa Kalimantan -->
+  <div class="card green">
+    <h3>🗺️ Suku Bangsa di Pulau Kalimantan (Soal 5) ← Sering Keluar!</h3>
+    <p>Suku-suku dari Kalimantan (Tabel 4.2):</p>
+    <p style="margin-top:.5rem;background:#e8f5e9;padding:.6rem .8rem;border-radius:8px;font-weight:700;color:#1b5e20;font-size:.9rem;">
+      Dayak Kayaan · Dayak Kenyak · Dayak Abai · Dayak Kayong · Dayak Kepuas (dan lainnya)
+    </p>
+    <p style="margin-top:.5rem;font-size:.82rem;color:#555;">Ingat: Suku Kalimantan → dominasi suku <strong>Dayak</strong> dengan berbagai cabangnya</p>
+  </div>
+
+  <!-- Semboyan -->
+  <div class="card blue">
+    <h3>📜 Semboyan Bangsa Indonesia (Soal 8)</h3>
+    <p style="font-size:1.1rem;font-weight:700;text-align:center;padding:.6rem;background:#e3f2fd;border-radius:8px;color:#1a4d8f;">
+      "Bhinneka Tunggal Ika"
+    </p>
+    <ul style="margin-top:.6rem;">
+      <li>Artinya: <strong>berbeda-beda tetapi tetap satu jua</strong></li>
+      <li>Dari Kitab <strong>Sutasoma</strong> — Empu Tantular</li>
+      <li>Tercantum dalam pita yang dicengkeram <strong>Garuda Pancasila</strong></li>
+    </ul>
+  </div>
+
+  <!-- Agama & Tabel -->
+  <div class="card gold">
+    <h3>🕌 Keberagaman Agama di Indonesia (Soal 20 & 9)</h3>
+    <p style="font-size:.82rem;margin-bottom:.6rem;">Pemerintah Indonesia mengakui <strong>6 agama resmi</strong> dan melindungi penghayat kepercayaan (Pasal 28E & 29 UUD 1945).</p>
+    <table class="tbl">
+      <tr><th>Agama</th><th>Kitab Suci</th><th>Tempat Ibadah</th><th>Hari Raya</th></tr>
+      <tr><td>Islam</td><td>Al-Qur'an</td><td>Masjid</td><td>Idulfitri, Iduladha</td></tr>
+      <tr><td>Kristen</td><td>Alkitab</td><td>Gereja</td><td>Natal</td></tr>
+      <tr><td>Katolik</td><td>Alkitab</td><td>Gereja Katedral</td><td>Natal</td></tr>
+      <tr><td>Hindu</td><td>Weda</td><td>Pura</td><td>Nyepi</td></tr>
+      <tr><td>Buddha</td><td>Tripitaka</td><td>Vihara/Wihara</td><td>Waisak</td></tr>
+      <tr><td>Khonghucu</td><td>Si Shu</td><td>Klenteng</td><td>Imlek</td></tr>
+    </table>
+  </div>
+
+  <!-- Suku Tabel -->
+  <div class="card green">
+    <h3>👥 Suku Bangsa per Wilayah (Tabel 4.2)</h3>
+    <div class="suku-grid">
+      <div class="suku-card"><h5>🏝️ Sumatra</h5><p>Aceh, Batak, Nias, Minangkabau, Jambi, Palembang, Lampung, Melayu, Anak Dalam</p></div>
+      <div class="suku-card"><h5>🏔️ Jawa & Bali</h5><p>Jawa, Sunda, Betawi, Baduy, Bali, Madura, Osing, Tengger, Samin</p></div>
+      <div class="suku-card"><h5>🌿 Kalimantan</h5><p><strong>Dayak Kayaan, Dayak Kenyak, Dayak Abai, Dayak Kayong, Dayak Kepuas</strong> ← hafal ini!</p></div>
+      <div class="suku-card"><h5>⚓ Sulawesi</h5><p>Makassar, Bugis, Minahasa, Gorontalo</p></div>
+      <div class="suku-card"><h5>🌺 Nusa Tenggara</h5><p>Sasak, Bima, Dompu, Abui, Alor, Ende, Kupang</p></div>
+      <div class="suku-card"><h5>🐚 Maluku & Papua</h5><p>Maluku: Alfuru, Ambon, Buru. Papua: Abau, Hatam, Barau</p></div>
+    </div>
+  </div>
+
+  <!-- Tujuan Pendidikan Nasional -->
+  <div class="card blue">
+    <h3>🎓 Tujuan Sistem Pendidikan Nasional (Soal 9) — UU No.20/2003</h3>
+    <p>Mengembangkan potensi peserta didik agar menjadi manusia yang <strong>beriman & bertakwa</strong> kepada Tuhan YME, berakhlak mulia, sehat, berilmu, cakap, kreatif, mandiri, dan menjadi warga negara yang demokratis serta bertanggung jawab.</p>
+  </div>
+
+  <!-- Bahasa Indonesia -->
+  <div class="card">
+    <h3>🗣️ Manfaat Bahasa Indonesia (Soal 10)</h3>
+    <ul>
+      <li>Sebagai <strong>bahasa persatuan</strong> seluruh rakyat Indonesia</li>
+      <li>Alat komunikasi antarsuku bangsa yang berbeda bahasa daerah</li>
+      <li>Memperkuat rasa persatuan dan kesatuan bangsa</li>
+      <li>Media pendidikan dan ilmu pengetahuan nasional</li>
+    </ul>
+  </div>
+
+  <!-- Bentuk Keberagaman -->
+  <div class="card gold">
+    <h3>🎨 Bentuk-Bentuk Keberagaman (Soal 16)</h3>
+    <ul>
+      <li><strong>Suku bangsa</strong> (>1.300 suku)</li>
+      <li><strong>Agama dan kepercayaan</strong></li>
+      <li><strong>Ras</strong></li>
+      <li><strong>Budaya</strong> (bahasa daerah, adat istiadat, kesenian, rumah adat, makanan khas)</li>
+      <li><strong>Antargolongan</strong> (status sosial, profesi, pandangan)</li>
+    </ul>
+  </div>
+
+  <!-- Rumah Adat Dayak -->
+  <div class="card green">
+    <h3>🏠 Rumah Adat Suku Dayak (Soal 17) ← Penting!</h3>
+    <p style="background:#e8f5e9;padding:.7rem;border-radius:8px;font-weight:700;font-size:.95rem;color:#1b5e20;">
+      🏡 Rumah Panjang / Lamin (Rumah Betang)
+    </p>
+    <p style="margin-top:.5rem;font-size:.83rem;color:#444;">Rumah adat suku Dayak dari Kalimantan. Bentuknya panjang dan ditinggali banyak keluarga sekaligus. Dibuat dari kayu ulin yang kuat. Berbeda dengan rumah adat suku Baduy (Jawa Barat) yang terbuat dari bambu dan kayu ramah lingkungan.</p>
+  </div>
+
+  <!-- Manfaat Keberagaman -->
+  <div class="card">
+    <h3>✅ Manfaat Keberagaman (Soal 18)</h3>
+    <ul>
+      <li>Memperkaya khasanah budaya bangsa</li>
+      <li>Meningkatkan kreativitas dan inovasi</li>
+      <li>Menjadi kekuatan & daya tarik wisata budaya</li>
+      <li>Menambah rasa bangga sebagai bangsa Indonesia</li>
+      <li>Menumbuhkan rasa toleransi dan saling menghargai</li>
+    </ul>
+  </div>
+
+  <!-- Perubahan Sosial & Budaya -->
+  <div class="card blue">
+    <h3>🔄 Sikap terhadap Perubahan Sosial & Budaya (Soal 21–25)</h3>
+    <ul>
+      <li>Perubahan sosial: dari dalam (internal) atau luar (globalisasi/eksternal)</li>
+      <li>Sikap yang tepat: <strong>SELEKTIF</strong> — menerima yang positif, menolak yang negatif</li>
+      <li>Contoh: menerima teknologi (positif), menolak budaya bebas yang merusak moral (negatif)</li>
+      <li>Arti penting persatuan & kesatuan: <strong>memperkuat ketahanan nasional, mempercepat pembangunan, menciptakan stabilitas</strong></li>
+    </ul>
+  </div>
+
+  <!-- Cara Menghargai -->
+  <div class="card gold">
+    <h3>💛 Cara Menghargai Keberagaman (Soal 6–7, 11–14)</h3>
+    <ul>
+      <li>Tidak menghina atau merendahkan budaya/agama/suku lain</li>
+      <li>Berteman tanpa membeda-bedakan SARA</li>
+      <li>Menghormati perayaan hari besar agama lain</li>
+      <li>Berpartisipasi dalam kegiatan budaya lokal</li>
+      <li>Menggunakan Bahasa Indonesia sebagai bahasa persatuan</li>
+      <li>Menerapkan sikap toleransi, kerja sama, dan gotong royong</li>
+    </ul>
+  </div>
+
+  <div class="tip">
+    <h4>📌 Ingat Cepat: Suku Terbesar Indonesia</h4>
+    <ul>
+      <li>🥇 Suku <strong>Jawa</strong> — 40,22% (terbesar)</li>
+      <li>🥈 Suku <strong>Sunda</strong> — 15,50%</li>
+      <li>🥉 Suku <strong>Batak</strong> — 3,58%</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ======== NKRI ======== -->
+<div class="section" id="nkri">
+  <div class="sec-title"><div class="sec-num blue">🗺️</div><h2>Wilayah NKRI — Soal 26–50</h2></div>
+
+  <div class="tip">
+    <h4>🔑 KUNCI INGAT: Unsur Negara = <strong>W-R-P-P</strong></h4>
+    <p><strong>W</strong>ilayah · <strong>R</strong>akyat · <strong>P</strong>emerintah berdaulat → syarat <span class="hl">KONSTITUTIF</span> (mutlak)<br>
+    <strong>P</strong>engakuan negara lain → syarat <span class="hl">DEKLARATIF</span> (tambahan)<br>
+    Dasar hukum: <strong>Konvensi Montevideo 1933</strong></p>
+  </div>
+
+  <!-- Pengertian Negara -->
+  <div class="card blue">
+    <h3>📖 Pengertian Negara Menurut Para Ahli (Soal 26–27)</h3>
+    <table class="tbl">
+      <tr><th>Tokoh</th><th>Pengertian Negara</th></tr>
+      <tr><td><strong>Roger H. Soltau</strong></td><td>Alat (agency) atau wewenang (authority) yang mengatur/mengendalikan persoalan bersama atas nama masyarakat</td></tr>
+      <tr><td><strong>Harold J. Laski</strong></td><td>Masyarakat yang diintegrasikan dan memiliki wewenang memaksa yang sah, lebih berwenang dari individu/kelompok</td></tr>
+      <tr><td><strong>Max Weber</strong></td><td>Masyarakat yang memonopoli penggunaan kekerasan fisik secara sah dalam suatu wilayah</td></tr>
+      <tr><td><strong>Miriam Budiardjo</strong></td><td>Organisasi dalam suatu wilayah yang mempunyai kekuasaan tertinggi yang sah dan ditaati rakyatnya</td></tr>
+      <tr><td><strong>John Locke</strong></td><td>Negara dibentuk atas dasar perjanjian masyarakat (kontrak sosial) untuk melindungi hak-hak alami manusia (hidup, kebebasan, kepemilikan)</td></tr>
+      <tr><td><strong>Ir. Sukarno</strong></td><td>Bangsa adalah satu persamaan karakter yang lahir karena persatuan pengalaman</td></tr>
+      <tr><td><strong>Moh. Hatta</strong></td><td>Mendukung bentuk negara federal/serikat agar daerah lebih merdeka mengatur dirinya</td></tr>
+      <tr><td><strong>Soepomo</strong></td><td>Mendukung negara integral/kesatuan — masyarakat diliputi semangat gotong royong & kekeluargaan</td></tr>
+    </table>
+  </div>
+
+  <!-- Unsur Negara -->
+  <div class="card">
+    <h3>🧱 Unsur-Unsur Terbentuknya Negara (Soal 28–35)</h3>
+    <table class="tbl">
+      <tr><th>Unsur</th><th>Jenis</th><th>Keterangan</th></tr>
+      <tr><td><strong>Wilayah</strong></td><td>Konstitutif</td><td>Unsur utama teritorial: darat, laut, udara, bawah tanah. Tanpa wilayah = bukan negara</td></tr>
+      <tr><td><strong>Rakyat</strong></td><td>Konstitutif</td><td>Orang yang mendiami wilayah, ingin bersatu, punya cita-cita sama</td></tr>
+      <tr><td><strong>Pemerintah Berdaulat</strong></td><td>Konstitutif</td><td>Lembaga negara yang berdaulat; fungsi: menciptakan ketertiban, melindungi rakyat, mempertahankan wilayah</td></tr>
+      <tr><td><strong>Pengakuan Negara Lain</strong></td><td>Deklaratif</td><td><strong>De facto</strong>: pengakuan berdasarkan fakta berdirinya negara. <strong>De jure</strong>: pengakuan berdasarkan hukum/perjanjian</td></tr>
+    </table>
+    <p style="margin-top:.5rem;font-size:.82rem;color:#555;">Unsur <strong>teritorial/wilayah</strong> = unsur utama dalam konsep teritorial pembentukan negara (Soal 29)</p>
+  </div>
+
+  <!-- Penduduk -->
+  <div class="card gold">
+    <h3>👤 Pengertian Penduduk (Soal 31)</h3>
+    <p>Penduduk adalah <strong>orang-orang yang bertempat tinggal secara tetap dalam wilayah suatu negara dan tunduk pada kekuasaan negara tersebut.</strong></p>
+    <p style="margin-top:.4rem;font-size:.82rem;color:#555;">Bukan penduduk: turis, duta besar negara asing (tinggal sementara)</p>
+  </div>
+
+  <!-- Wilayah Laut -->
+  <div class="card blue">
+    <h3>🌊 Ruang Lingkup Wilayah NKRI — Perairan (Soal 34, 37)</h3>
+    <div class="laut-grid">
+      <div class="laut-card">
+        <div class="laut-km">12 mil</div>
+        <div class="laut-nama">Laut Teritorial</div>
+        <div class="laut-desc">Kedaulatan penuh; dari garis pangkal saat air surut</div>
+      </div>
+      <div class="laut-card">
+        <div class="laut-km">24 mil</div>
+        <div class="laut-nama">Zona Tambahan</div>
+        <div class="laut-desc">Penegakan hukum bea cukai, imigrasi, fiskal, sanitasi</div>
+      </div>
+      <div class="laut-card" style="border-top-color:var(--red);">
+        <div class="laut-km" style="color:var(--red);">200 mil</div>
+        <div class="laut-nama">ZEE</div>
+        <div class="laut-desc">Hak mengelola sumber daya alam (ikan, minyak, gas)</div>
+      </div>
+      <div class="laut-card">
+        <div class="laut-km">200 mil</div>
+        <div class="laut-nama">Landas Kontinen</div>
+        <div class="laut-desc">Dasar laut & tanah di bawahnya hingga 200 mil</div>
+      </div>
+    </div>
+    <p style="font-size:.82rem;color:#555;margin-top:.3rem;">Wilayah udara: diukur mulai permukaan daratan & perairan hingga <strong>110 km</strong> ke atas. Tujuan: navigasi udara, pertahanan, ekonomi (Soal 38)</p>
+  </div>
+
+  <!-- ZEE -->
+  <div class="card">
+    <h3>🐟 Zona Ekonomi Eksklusif / ZEE (Soal 37)</h3>
+    <p>ZEE adalah <strong>zona di luar laut teritorial dan zona tambahan</strong>, dengan batas terluar <strong>200 mil laut</strong> dari garis pangkal. Di zona ini Indonesia memiliki <strong>hak berdaulat</strong> untuk mengelola sumber daya alam (ikan, minyak bumi, gas) tapi bukan kedaulatan penuh — kapal asing boleh melintas.</p>
+  </div>
+
+  <!-- Pasal-Pasal Penting -->
+  <div class="card gold">
+    <h3>📜 Pasal-Pasal Penting (Soal 40–41) ← Sering Keluar!</h3>
+    <table class="tbl">
+      <tr><th>Pasal</th><th>Isi</th></tr>
+      <tr><td><strong>Pasal 1 ayat (1) UUD 1945</strong></td><td>"Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik" → Dasar Negara Kesatuan & Bentuk Negara</td></tr>
+      <tr><td><strong>Pasal 29 ayat (2) UUD 1945</strong></td><td>Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing</td></tr>
+      <tr><td><strong>UU No. 43 Tahun 2008</strong></td><td>Tentang Wilayah Negara (mengatur ruang lingkup wilayah NKRI)</td></tr>
+      <tr><td><strong>UU No. 20 Tahun 2003</strong></td><td>Sistem Pendidikan Nasional</td></tr>
+    </table>
+  </div>
+
+  <!-- Negara Kesatuan vs Federal -->
+  <div class="compare">
+    <div class="compare-col k">
+      <h4>🏛️ Negara Kesatuan (Soal 42)</h4>
+      <ul>
+        <li>Satu konstitusi</li>
+        <li>Satu kepala negara</li>
+        <li>Satu parlemen/DPR</li>
+        <li>Satu kabinet</li>
+        <li>Kedaulatan penuh di tangan pemerintah pusat</li>
+        <li>Contoh: <strong>Indonesia, Perancis, Jepang</strong></li>
+      </ul>
+    </div>
+    <div class="compare-col f">
+      <h4>🏗️ Negara Federal (Soal 44)</h4>
+      <ul>
+        <li>Tiap negara bagian punya konstitusi sendiri</li>
+        <li>Pimpinan & parlemen sendiri di tiap negara bagian</li>
+        <li>Hubungan luar negeri = wewenang pemerintah federal</li>
+        <li>Negara bagian tidak berdaulat penuh</li>
+        <li>Contoh: <strong>Amerika Serikat, Jerman, Malaysia</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Pendapat tentang Negara -->
+  <div class="card blue">
+    <h3>💬 Analisis Pendapat Tokoh tentang Negara (Soal 39, 43)</h3>
+    <ul>
+      <li><strong>Moh. Hatta</strong> → mendukung <em>negara federal/serikat</em> agar daerah lebih otonom mengatur dirinya, cocok untuk Indonesia yang beragam</li>
+      <li><strong>Ir. Soepomo</strong> → mendukung <em>negara integral/kesatuan</em> — "pemimpin bersatu jiwa dengan rakyat", masyarakat diliputi semangat gotong royong & kekeluargaan</li>
+      <li><strong>Muhammad Yamin & Sukarno</strong> → setuju dengan Soepomo, mendukung negara kesatuan</li>
+      <li>Mayoritas BPUPK → memilih negara kesatuan</li>
+    </ul>
+  </div>
+
+  <!-- KMB -->
+  <div class="card">
+    <h3>🤝 Pengakuan Internasional & KMB (Soal 40)</h3>
+    <ul>
+      <li>Indonesia de facto merdeka: <strong>17 Agustus 1945</strong></li>
+      <li>Pengakuan de jure oleh Belanda melalui: <strong>Konferensi Meja Bundar (KMB)</strong></li>
+      <li>Tempat: <strong>Den Haag, Belanda</strong></li>
+      <li>Tanggal pengakuan: <strong>27 Desember 1949</strong></li>
+    </ul>
+  </div>
+
+  <!-- Sikap yang Mengancam & Mendukung NKRI -->
+  <div class="card">
+    <h3>🚫 Sikap yang MENGANCAM Keutuhan NKRI (Soal 45–46)</h3>
+    <table class="tbl">
+      <tr><th>Sikap</th><th>Pengertian</th></tr>
+      <tr><td><strong>Individualisme</strong></td><td>Selalu mementingkan diri sendiri, menutup diri dari lingkungan</td></tr>
+      <tr><td><strong>Sukuisme</strong></td><td>Mementingkan sukunya sendiri, menganggap suku sendiri lebih unggul</td></tr>
+      <tr><td><strong>Etnosentrisme</strong></td><td>Menganggap budaya bangsanya lebih baik, merendahkan budaya bangsa lain</td></tr>
+      <tr><td><strong>Fanatisme</strong></td><td>Menganggap keyakinan diri paling benar, merendahkan agama orang lain</td></tr>
+      <tr><td><strong>Ekstremisme</strong></td><td>Ingin mengubah keadaan dengan kekerasan (dalam bidang politik/agama)</td></tr>
+    </table>
+  </div>
+
+  <div class="card green">
+    <h3>✅ Sikap yang MENDUKUNG Keutuhan NKRI (Soal 47–50)</h3>
+    <table class="tbl">
+      <tr><th>Sikap</th><th>Contoh Tindakan</th></tr>
+      <tr><td><strong>Cinta Tanah Air (Nasionalisme)</strong></td><td>Menjaga keamanan lingkungan, memakai produk Indonesia, tidak merusak lingkungan</td></tr>
+      <tr><td><strong>Rela Berkorban</strong></td><td>Menjadi relawan bencana, mengikuti kerja bakti, bela negara</td></tr>
+      <tr><td><strong>Toleransi</strong></td><td>Menghormati ibadah tetangga berbeda agama, tidak memaksakan kehendak</td></tr>
+      <tr><td><strong>Kerja Sama</strong></td><td>Gotong royong bersih-bersih kelas, ronda malam bersama warga</td></tr>
+      <tr><td><strong>Perwujudan Cinta Tanah Air</strong></td><td>Mengikuti upacara bendera, belajar dengan giat, melestarikan budaya daerah</td></tr>
+    </table>
+  </div>
+
+  <!-- Upaya Menjaga Wilayah -->
+  <div class="card gold">
+    <h3>🛡️ Upaya Menjaga Keutuhan Wilayah per Lingkup</h3>
+    <table class="tbl">
+      <tr><th>Lingkup</th><th>Contoh Sikap</th></tr>
+      <tr><td><strong>Keluarga</strong></td><td>Rukun, harmonis, saling menghormati antar anggota keluarga</td></tr>
+      <tr><td><strong>Sekolah</strong></td><td>Gotong royong kebersihan kelas, menjaga nama baik sekolah, menghargai teman</td></tr>
+      <tr><td><strong>Masyarakat</strong></td><td>Ronda malam, kerja bakti lingkungan, menghormati tetangga</td></tr>
+      <tr><td><strong>Bangsa</strong></td><td>Bela negara, tidak menyebarkan hoaks, menjaga NKRI dari separatisme</td></tr>
+    </table>
+  </div>
+
+  <!-- Pencemaran Air -->
+  <div class="card blue">
+    <h3>💧 Mengurangi Dampak Pencemaran Air di Perairan Indonesia (Soal 36)</h3>
+    <ul>
+      <li>Tidak membuang sampah/limbah ke sungai atau laut</li>
+      <li>Mendaur ulang sampah (pola 3R: Reduce, Reuse, Recycle)</li>
+      <li>Menggunakan energi terbarukan (mengurangi limbah industri)</li>
+      <li>Menegakkan hukum terhadap pelaku pencemaran</li>
+      <li>Menanam pohon/vegetasi di tepi sungai (penghijauan)</li>
+    </ul>
+  </div>
+
+  <div class="tip">
+    <h4>📌 Ingat Cepat Angka Wilayah NKRI</h4>
+    <ul>
+      <li>Jumlah pulau: <strong>16.766 pulau</strong> (BPS 2021)</li>
+      <li>Luas daratan: <strong>±2.028.087 km²</strong> (25% total wilayah)</li>
+      <li>Total wilayah: <strong>8.300.000 km²</strong></li>
+      <li>Panjang garis pantai: <strong>108.000 km</strong></li>
+      <li>Laut teritorial: <strong>12 mil</strong> | Zona tambahan: <strong>24 mil</strong> | ZEE: <strong>200 mil</strong></li>
+      <li>Pasal negara kesatuan: <strong>Pasal 1 ayat (1) UUD 1945</strong></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ======== KUIS ======== -->
+<div class="section" id="kuis">
+  <div class="sec-title"><div class="sec-num gold">🧠</div><h2>Latihan Soal — Sesuai Kisi-Kisi</h2></div>
+
+  <div class="score-bar">
+    <span>Skor:</span>
+    <span class="score-num" id="snum">0</span>
+    <span>/ <span id="stotal">0</span></span>
+    <button class="reset-btn" onclick="resetKuis()">🔄 Reset</button>
+  </div>
+
+  <div id="kuis-wrap"></div>
+</div>
+
+</div><!-- /main -->
+
+<script>
+function go(id) {
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  const idx = ['bti','nkri','kuis'].indexOf(id);
+  document.querySelectorAll('.nav-btn')[idx].classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+const Q = [
+  // BHINNEKA TUNGGAL IKA
+  {q:"Semboyan nasional Indonesia 'Bhinneka Tunggal Ika' berasal dari kitab ...", opts:["Negarakertagama","Sutasoma","Ramayana","Mahabharata"], ans:1, tip:"Bhinneka Tunggal Ika dari Kitab Sutasoma karya Empu Tantular (zaman Majapahit)."},
+  {q:"Menurut Din Syamsuddin, keberagaman merupakan ... manusia yang tidak bisa dihilangkan.", opts:["Kelemahan","Musibah","Fitrah","Pilihan"], ans:2, tip:"Keberagaman adalah FITRAH manusia — harus diterima sebagai keniscayaan."},
+  {q:"Faktor penyebab keberagaman masyarakat Indonesia yang terkait posisi geografisnya adalah ...", opts:["Letak astronomis","Letak strategis diapit 2 samudra dan 2 benua","Jumlah penduduk yang banyak","Sistem pemerintahan daerah"], ans:1, tip:"Letak strategis: diapit Samudra Pasifik & Hindia, Benua Asia & Australia → jalur perdagangan → masuk berbagai pengaruh."},
+  {q:"Suku bangsa yang berasal dari Pulau Kalimantan adalah ...", opts:["Suku Bugis dan Makassar","Suku Sasak dan Bima","Suku Dayak Kayaan dan Dayak Kenyak","Suku Batak dan Melayu"], ans:2, tip:"Suku dari Kalimantan dominasi Dayak (Dayak Kayaan, Kenyak, Abai, Kayong, Kepuas). Bugis/Makassar = Sulawesi; Sasak = NTB; Batak = Sumatra."},
+  {q:"Rumah adat suku Dayak dari Kalimantan adalah ...", opts:["Rumah Gadang","Rumah Lamin/Betang (Rumah Panjang)","Rumah Joglo","Rumoh Aceh"], ans:1, tip:"Rumah Lamin / Betang / Rumah Panjang = rumah adat suku Dayak. Rumah Gadang = Minangkabau. Joglo = Jawa."},
+  {q:"Agama yang tempat ibadahnya adalah Vihara dan hari rayanya Waisak adalah ...", opts:["Hindu","Khonghucu","Katolik","Buddha"], ans:3, tip:"Buddha: Kitab Tripitaka, Tempat Ibadah Vihara/Wihara, Hari Raya Waisak."},
+  {q:"Kitab suci agama Khonghucu adalah ...", opts:["Tripitaka","Weda","Si Shu","Alkitab"], ans:2, tip:"Khonghucu: Kitab Si Shu, Tempat Ibadah Klenteng, Hari Raya Imlek."},
+  {q:"Agama Hindu hari rayanya adalah ... dan tempat ibadahnya ...", opts:["Natal – Gereja","Nyepi – Pura","Waisak – Vihara","Imlek – Klenteng"], ans:1, tip:"Hindu: Kitab Weda, Pura, Hari Raya Nyepi."},
+  {q:"Sikap yang paling tepat dalam menghadapi perubahan budaya akibat globalisasi adalah ...", opts:["Menolak semua budaya asing","Menerima semua budaya asing","Bersikap selektif — menerima yang positif, menolak yang negatif","Mengisolasi diri dari pengaruh luar"], ans:2, tip:"Selektif = kunci! Ambil yang positif (teknologi, ilmu), tolak yang negatif (budaya bebas, perilaku menyimpang)."},
+  {q:"Bangsa yang majemuk artinya ...", opts:["Bangsa yang kaya raya","Bangsa yang terdiri dari berbagai suku, agama, budaya, ras yang beragam","Bangsa yang maju secara ekonomi","Bangsa yang memiliki banyak pulau"], ans:1, tip:"Majemuk = plural = terdiri dari berbagai unsur/komponen yang beragam."},
+  // NKRI
+  {q:"Unsur-unsur yang bersifat konstitutif (mutlak) terbentuknya suatu negara adalah ...", opts:["Wilayah, rakyat, pengakuan negara lain","Rakyat, pemerintah berdaulat, pengakuan de jure","Wilayah, rakyat, pemerintah yang berdaulat","Wilayah, budaya, bahasa nasional"], ans:2, tip:"Konstitutif (mutlak) = Wilayah + Rakyat + Pemerintah Berdaulat. Pengakuan negara lain = deklaratif (tambahan)."},
+  {q:"Pengertian negara menurut Roger H. Soltau adalah ...", opts:["Masyarakat yang memonopoli kekerasan fisik secara sah","Alat atau wewenang yang mengatur persoalan bersama atas nama masyarakat","Organisasi dengan kekuasaan tertinggi yang ditaati rakyat","Kontrak sosial untuk melindungi hak-hak alami manusia"], ans:1, tip:"Roger H. Soltau: negara = ALAT/WEWENANG yang mengatur persoalan bersama."},
+  {q:"Pengertian negara menurut John Locke berkaitan dengan ...", opts:["Monopoli kekerasan fisik","Kontrak sosial untuk melindungi hak hidup, kebebasan, dan kepemilikan","Integrasi masyarakat dengan wewenang memaksa","Kekuasaan tertinggi yang sah"], ans:1, tip:"John Locke: negara lahir dari kontrak sosial untuk melindungi hak-hak alami (hidup, kebebasan, kepemilikan/properti)."},
+  {q:"Unsur utama dalam konsep teritorial dalam pembentukan negara adalah ...", opts:["Rakyat","Wilayah","Pemerintah","Pengakuan"], ans:1, tip:"WILAYAH = unsur utama teritorial. Tanpa wilayah yang jelas, tidak ada negara."},
+  {q:"Pengakuan suatu negara berdasarkan pertimbangan hukum/perjanjian disebut pengakuan ...", opts:["De facto","Konstitutif","De jure","Deklaratif"], ans:2, tip:"De jure = pengakuan berdasarkan hukum/perjanjian. De facto = pengakuan berdasarkan fakta berdirinya negara."},
+  {q:"Zona Ekonomi Eksklusif (ZEE) Indonesia membentang sejauh ... dari garis pangkal.", opts:["12 mil laut","24 mil laut","100 mil laut","200 mil laut"], ans:3, tip:"ZEE = 200 mil laut. Di sini Indonesia punya hak mengelola SDA (ikan, minyak, gas)."},
+  {q:"Pasal yang menegaskan bahwa 'Negara Indonesia adalah Negara Kesatuan yang berbentuk Republik' adalah ...", opts:["Pasal 1 ayat (2) UUD 1945","Pasal 2 ayat (1) UUD 1945","Pasal 1 ayat (1) UUD 1945","Pasal 3 ayat (1) UUD 1945"], ans:2, tip:"Pasal 1 ayat (1) UUD NRI 1945 = dasar hukum bentuk negara kesatuan republik Indonesia."},
+  {q:"Ciri-ciri negara kesatuan adalah ...", opts:["Tiap daerah punya konstitusi sendiri","Satu konstitusi, satu kepala negara, satu parlemen, satu kabinet","Negara bagian boleh hubungan luar negeri sendiri","Pemerintah daerah berdaulat penuh"], ans:1, tip:"Negara kesatuan: SATU konstitusi, SATU kepala negara, SATU parlemen, SATU kabinet. Berbeda dengan federal."},
+  {q:"Tokoh yang berpendapat agar bentuk negara Indonesia adalah negara kesatuan/integral adalah ...", opts:["Drs. Moh. Hatta","Ir. Soepomo","Muhammad Yamin saja","B.J. Habibie"], ans:1, tip:"Soepomo mendukung negara integral/kesatuan. Hatta mendukung federal. Akhirnya kesatuan yang dipilih (mayoritas BPUPK setuju)."},
+  {q:"Etnosentrisme adalah sikap ...", opts:["Mementingkan suku sendiri","Menganggap budaya bangsanya lebih baik dari bangsa lain","Menganggap agama sendiri paling benar","Mementingkan diri sendiri"], ans:1, tip:"Etnosentrisme = menganggap budaya BANGSA sendiri lebih baik, merendahkan budaya bangsa lain. Sukuisme = mementingkan suku. Fanatisme = soal keyakinan/agama."},
+  {q:"Belanda mengakui kemerdekaan Indonesia melalui ...", opts:["Perjanjian Renville","Perjanjian Linggarjati","Konferensi Meja Bundar (KMB)","Perjanjian Roem-Royen"], ans:2, tip:"KMB di Den Haag, Belanda → Belanda mengakui kedaulatan Indonesia. Pengakuan resmi: 27 Desember 1949."},
+  {q:"Tindakan berikut yang MENGANCAM keutuhan NKRI adalah ...", opts:["Gotong royong membersihkan lingkungan","Mengikuti upacara bendera","Menyebarkan ujaran kebencian berbasis SARA","Menghormati tetangga berbeda agama"], ans:2, tip:"Ujaran kebencian berbasis SARA (suku, agama, ras, antargolongan) mengancam persatuan dan keutuhan NKRI."},
+  {q:"Perwujudan perilaku cinta tanah air dalam kehidupan sehari-hari adalah ...", opts:["Membeli produk luar negeri","Menggunakan bahasa daerah saja","Mengikuti upacara bendera dan melestarikan budaya daerah","Menghindari kegiatan kemasyarakatan"], ans:2, tip:"Cinta tanah air: upacara bendera, melestarikan budaya, memakai produk dalam negeri, menjaga lingkungan."},
+  {q:"Contoh sikap toleransi dalam keberagaman adalah ...", opts:["Memaksakan agama kepada orang lain","Merayakan hari raya agama sendiri dan menghormati perayaan agama lain","Bergaul hanya dengan sesuku","Menganggap budaya sendiri paling baik"], ans:1, tip:"Toleransi = saling menghormati perbedaan. Contoh: menghormati ibadah/perayaan agama lain meski kita berbeda keyakinan."},
+  {q:"Contoh sikap kerja sama dalam menjaga keutuhan NKRI adalah ...", opts:["Ronda malam bersama warga","Hanya berteman sesama suku","Menolak kerja bakti lingkungan","Tidak peduli dengan lingkungan sekitar"], ans:0, tip:"Ronda malam bersama = kerja sama menjaga keamanan lingkungan = bentuk nyata menjaga keutuhan NKRI dari tingkat masyarakat."},
+  {q:"Fungsi pemerintah yang berdaulat dalam suatu negara adalah ...", opts:["Hanya memungut pajak","Menciptakan ketertiban, melindungi rakyat, dan mempertahankan wilayah","Mengatur perdagangan internasional saja","Menerima pengakuan dari negara lain"], ans:1, tip:"Fungsi pemerintah berdaulat: menciptakan ketertiban & keamanan, melindungi rakyat, mempertahankan wilayah, menjalin hubungan luar negeri."},
+  {q:"Wilayah udara NKRI diukur dari permukaan daratan dan perairan hingga ...", opts:["50 km","100 km","110 km","200 km"], ans:2, tip:"Wilayah udara Indonesia = hingga 110 km dari permukaan. Di atasnya = wilayah antariksa."},
+  {q:"Rumah ibadah umat Khonghucu disebut ...", opts:["Pura","Vihara","Gereja Katedral","Klenteng"], ans:3, tip:"Khonghucu = Klenteng. Pura = Hindu. Vihara = Buddha. Gereja Katedral = Katolik."},
+  {q:"Berikut yang BUKAN ciri-ciri negara federal adalah ...", opts:["Tiap negara bagian punya konstitusi sendiri","Satu konstitusi untuk seluruh wilayah","Tiap negara bagian punya parlemen sendiri","Negara bagian tidak berdaulat penuh"], ans:1, tip:"SATU konstitusi = ciri NEGARA KESATUAN, bukan federal. Federal: tiap negara bagian punya konstitusi sendiri."},
+  {q:"Tujuan pemanfaatan wilayah udara Indonesia antara lain ...", opts:["Hanya untuk pariwisata","Navigasi udara, pertahanan keamanan, dan kepentingan ekonomi","Tempat pembuangan limbah","Hanya untuk kepentingan militer"], ans:1, tip:"Wilayah udara dimanfaatkan untuk navigasi (penerbangan), pertahanan keamanan (TNI AU), dan ekonomi (bisnis penerbangan, sumber daya atmosfer)."},
+  {q:"Laut teritorial Indonesia lebarnya ... mil laut dari garis pangkal kepulauan.", opts:["6 mil","12 mil","24 mil","200 mil"], ans:1, tip:"Laut Teritorial = 12 mil. Di sini Indonesia punya kedaulatan penuh — kapal asing harus izin."},
+];
+
+let answered = new Array(Q.length).fill(false);
+let score = 0;
+
+function renderKuis() {
+  document.getElementById('stotal').textContent = Q.length;
+  document.getElementById('snum').textContent = 0;
+  const w = document.getElementById('kuis-wrap');
+  w.innerHTML = Q.map((q,i) => `
+    <div class="q-box" id="qb${i}">
+      <div class="q-num">Soal ${i+1} — ${i<10?'🌏 Bhinneka':'🗺️ NKRI'}</div>
+      <h3>${q.q}</h3>
+      <div class="opts">${q.opts.map((o,j)=>`<button class="opt" id="o${i}_${j}" onclick="check(${i},${j})">${String.fromCharCode(65+j)}. ${o}</button>`).join('')}</div>
+      <div class="fb" id="fb${i}"></div>
+    </div>`).join('');
+}
+
+function check(qi, oi) {
+  if (answered[qi]) return;
+  answered[qi] = true;
+  const c = Q[qi].ans;
+  for (let j=0;j<Q[qi].opts.length;j++) {
+    const b = document.getElementById(`o${qi}_${j}`);
+    b.disabled = true;
+    if (j===c) b.classList.add('correct');
+    else if (j===oi) b.classList.add('wrong');
+  }
+  const fb = document.getElementById('fb'+qi);
+  if (oi===c) { score++; document.getElementById('snum').textContent=score; fb.className='fb ok'; fb.textContent='✅ Benar! '+Q[qi].tip; }
+  else { fb.className='fb no'; fb.textContent='❌ Salah. '+Q[qi].tip; }
+}
+
+function resetKuis() {
+  answered = new Array(Q.length).fill(false);
+  score = 0;
+  renderKuis();
+}
+
+renderKuis();
+</script>
+</body>
+</html>
